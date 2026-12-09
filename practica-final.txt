@@ -1,0 +1,33 @@
+------------------------------------------------------------------------------
+
+PROBLEMÁTICA
+
+La compañía American MegaDesign está enfrentando problemas de ajuste en las piezas de muebles 
+debido a las discrepancias entre las medidas de los diseños, en centímetros, y las máquinas
+de fabricación, que utilzan pulgadas. 
+
+------------------------------------------------------------------------------
+
+ALGORITMO 
+
+1. Solicitar al usuario que ingrese las medidas de las piezas del mueble en cms
+2. Convertir la medida ingresada en centímetros a pulgadas
+3. Mostrar al usuario las medidas convertidas a pulgadas
+
+------------------------------------------------------------------------------
+
+PSEUDOCÓDIGO
+
+Inicio 
+
+    #Paso 1: Solicitar al usuario que ingrese las medidas de las piezas del mueble en cms
+    Mostrar mensaje: "Por favor, coloque las medidas de las piezas del mueble (en cms): "
+    Leer el dato ingresado y asignarlo al valor medida_en_cms en tipo de dato flotante
+
+    # Paso 2: Convertir la medida ingresada en centímetros a pulgadas
+    Convertir medida_en_pulgadas = medida_en_cms / 2.54
+
+    # Paso 3: Mostrar al usuario las medidas convertidas a pulgadas
+    Mostrar mensaje: "Las medidas en pulgadas de la pieza ingresada son:", medida_en_pulgadas
+
+Fin 
